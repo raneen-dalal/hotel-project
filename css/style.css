@@ -1,0 +1,410 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+:where(p,h1,h2,h3,label){
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        white-space: 5px;
+        line-height: 40px;
+
+}       
+
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+img {
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
+input {
+    padding: 10px;
+    width: 100%;
+}
+
+
+span {
+    color: #f7c08a;
+    font-weight: bold;
+}
+
+button {
+    background-color: #2c2c2b;
+    color: #fff;
+    width: 150px;
+    height: 40px;
+}
+a:hover{
+    color:#f7c08a ;
+}
+
+header {
+    width: 100%;
+    position: fixed;
+    background: #333;
+    color: #fff;
+    padding: 15px;
+
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#hero {
+    height: 100vh;
+    background-image: url(../media/view.jpg);
+
+}
+
+
+#hero .container {
+     background: #ffffffcc;
+      padding-top: 250px;
+    text-align: center;
+    line-height: 30px;
+}
+
+#hero .container h2 {
+    font-weight: bold;
+    font-size: 40px;
+    
+}
+#hero .container button a{
+        background-color: #2c2c2b;
+        color: #fff;
+        width: 150px;
+        height: 40px;
+        text-decoration: none;
+        
+
+}
+
+
+
+#history {
+    display: flex;
+
+}
+
+#history  .container div {
+    width: calc(100% /2);
+}
+
+
+#history .ldiv {
+    text-align: center;
+    background-color: #333;
+    color: #f4f4f4;
+    padding-top: 100px;
+    line-height: 40px;
+
+}
+
+
+#features {
+    display: flex;
+     background-color: #f5f5dc;
+}
+#features :hover {
+    background-color: #f7c08a;
+}
+#features div {
+    text-align: center;
+    justify-content: space-between;
+    width: calc(100% /3);
+    padding: 30px;
+    line-height: 50px;
+
+}
+
+footer {
+    background-color: #2c2c2b;
+    color: #f4f4f4;
+    text-align: center;
+    padding: 15px;
+}
+
+/* --------------------------- */
+/* About us */
+/* ---------------------------- */
+
+#about-us{
+    background: #ffffffcc;}
+#about-us  .container{
+    display: flex;
+}
+#about-us .container {
+    padding-top: 120px;
+    justify-content: space-between;
+}
+#about-us .container .ldiv {
+line-height: 30px;
+}
+
+#about-us .container  img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50% ;
+}
+#GuestSay  {
+    margin-top:10px ;
+    background-image: url(../media/a5d8e6fb42f24f42a83059305d6b6cea.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    max-width: 100%;
+}
+#GuestSay .container h2{
+    padding: 30px;
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    
+}
+#GuestSay .container div{
+    display: flex;
+     align-items: center;
+        background: #f7c08acc;
+        color: #000000;
+        padding: 30px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        text-align: left;
+
+ 
+} 
+#GuestSay .container div img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+/* ------------------------------------------- */
+/* contact  page*/
+/* ------------------------------------------- */
+
+#contact {
+    background: #ffffffcc;
+}
+
+#contact1 .container {
+    padding-top: 100px;
+    line-height: 50px;
+}
+
+
+#contact1 .container h2 {
+    font-weight: bold;
+}
+#contact1 .container button{
+   margin: 20px 0;
+}
+
+#contact2 {
+    color: #f4f4f4;
+    display: flex;
+    background-color:#333;
+}
+
+#contact2 div {
+    text-align: center;
+    justify-content: space-between;
+    width: calc(100% /3);
+    padding: 50px;
+    line-height: 50px;
+
+}
+/* ------------------------------------------- */
+/* التنسيقات المتجاوبة الموحدة - Responsive Design */
+/* ------------------------------------------- */
+
+@media (max-width: 768px) {
+    
+    /* 1. إصلاح الهيدر والقائمة */
+    header {
+        position: static; /* منع الهيدر من تغطية المحتوى في الموبايل */
+        padding: 10px 0;
+    }
+
+    header .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    header nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav ul li {
+        margin-left: 0;
+    }
+
+    /* 2. إصلاح قسم الهيرو (Enjoy Your Stay) */
+    #hero {
+        height: auto !important;
+        padding: 60px 0;
+        background-position: center;
+    }
+
+    #hero .container {
+        width: 90%;
+        padding: 30px 15px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.9); /* خلفية بيضاء خفيفة لتوضيح النص */
+    }
+
+    #hero .container h2 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+
+    #hero .container p {
+        line-height: 1.6;
+        margin: 15px 0;
+        white-space: normal; /* إلغاء أي تنسيق يمنع التفاف النص */
+    }
+
+    /* 3. إصلاح الزر وتوسط النص بداخله */
+    #hero .container button {
+        display: block;
+        width: 180px;
+        height: 45px;
+        margin: 20px auto 0; /* التوسط الأفقي */
+        border: none;
+        background-color: #2c2c2b;
+    }
+
+    #hero .container button a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+    }
+/* إصلاح قسم History في الموبايل */
+#history {
+    flex-direction: column; /* جعل الصورة فوق النص أو العكس */
+    display: flex;
+}
+
+#history .rdiv, #history .ldiv {
+    width: 100% !important; /* إلغاء تقسيم الـ 50% وجعل كل جزء يأخذ العرض الكامل */
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+#history .ldiv {
+    padding: 40px 20px; /* إعطاء مساحة تنفس للنص */
+    text-align: center;
+}
+
+#history .rdiv img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+#history .ldiv p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#history .ldiv button {
+    margin: 0 auto; /* توسيط الزر */
+    display: block;
+}
+    /* 4. إصلاح صفحة About (تنسيق النص والصورة البيضاوية) */
+    #about-us .container {
+        flex-direction: column-reverse; /* النص أولاً ثم الصورة */
+        padding-top: 40px;
+    }
+
+    #about-us .ldiv, #about-us .rdiv {
+        width: 100% !important;
+        text-align: center;
+    }
+
+    #about-us .ldiv p {
+        padding: 0 10px;
+        line-height: 1.6;
+    }
+
+    #about-us .rdiv img {
+        width: 180px;
+        height: 180px;
+        margin-bottom: 25px;
+        border-radius: 50%; /* ضمان بقاء الصورة دائرية/بيضاوية متناسقة */
+    }
+
+    /* 5. قسم آراء الضيوف - GuestSay */
+    #GuestSay {
+        height: auto !important;
+        padding: 40px 0;
+    }
+
+    #GuestSay .container div {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    #GuestSay .container div img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+
+    /* 6. إصلاح الفوتر - Footer */
+    footer {
+        padding: 20px;
+        font-size: 14px;
+        margin-top: 30px;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+    }
+}
